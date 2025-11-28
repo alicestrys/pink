@@ -1,0 +1,9 @@
+.bold{
+    font-weight: 700;
+}
+.cur{
+    font-style: italic;
+}
+.font{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
